@@ -28,7 +28,7 @@ def create_dummy_docx(file_path):
     return True
 
 def main():
-    student_email = "sandeeprathour500@gmail.com"
+    student_email = "testreciever@gmail.com"
     student_name = "Test Student"
     chapter_title = "AI Introduction"
     docx_file_path = "generated/test.docx"
