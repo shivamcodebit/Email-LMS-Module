@@ -18,3 +18,12 @@ __pycache__/
 
 # Generated DOCX testing files
 generated/
+
+# Audio pipeline
+audio-pipeline/.env
+audio-pipeline/temp/
+audio-pipeline/output/
+audio-pipeline/__pycache__/
+
+# Tooling
+.serena/

@@ -1,0 +1,4 @@
+python-docx
+httpx
+python-dotenv
+faster-whisper
